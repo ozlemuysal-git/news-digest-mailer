@@ -1,14 +1,25 @@
 # 🌐 news-digest-mailer
 
-An automated foreign press briefing tool that collects recent news articles about a configured country (default: **Turkiye**) from major international newspapers, translates headlines and summaries into your target language (default: **Turkish**), and sends a clean, mobile-friendly HTML email digest.
+A lightweight, free, automated foreign press briefing tool that collects recent news articles about a configured country (default: **Turkiye**) from major international newspapers, translates headlines and summaries into your target language (default: **Turkish**), and sends a clean, mobile-friendly HTML email digest. No paid APIs or subscriptions required.
 
 ---
 
 ## 📸 Preview
 
-|                                                                                      |                                                                                  |
-| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| ![Desktop preview](screenshots/desktop_screenshot.jpg) **Desktop view** (light mode) | ![Mobile preview](screenshots/mobile_screenshot.jpg) **Mobile view** (dark mode) |
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/desktop_screenshot.jpg" alt="Desktop preview" height="360" />&nbsp;&nbsp;&nbsp;
+      <br />
+      <sub><b>Desktop view</b> (light mode)</sub>
+    </td>
+    <td align="center">
+      &nbsp;&nbsp;&nbsp;<img src="screenshots/mobile_screenshot.jpg" alt="Mobile preview" height="360" />&nbsp;&nbsp;&nbsp;
+      <br />
+      <sub><b>Mobile view</b> (dark mode)</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
