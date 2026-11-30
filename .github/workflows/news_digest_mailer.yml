@@ -1,0 +1,40 @@
+name: News Digest Mailer
+
+on:
+  workflow_dispatch: # Run manually from the Actions tab
+
+concurrency:
+  group: news-briefing
+  cancel-in-progress: false  # Wait for the first run to finish instead of overlapping
+
+permissions:
+  contents: write # Needed to save seen_articles.json back to the repo
+
+jobs:
+  run-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch news and send briefing
+        env:
+          SENDER_EMAIL_ADDRESS: ${{ secrets.SENDER_EMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python main.py
+
+      - name: Save seen articles
+        run: |
+          if [ ! -f seen_articles.json ]; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add seen_articles.json
+          git diff --staged --quiet || (git commit -m "Update seen articles" && git pull --rebase && git push)
