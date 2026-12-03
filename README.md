@@ -23,12 +23,11 @@ A lightweight, free, automated foreign press briefing tool that collects recent 
 
 ---
 
-## ✨ Features
+## 🏗️ Architecture
 
-* Pulls articles directly from official RSS feeds.
-* Translates headlines and summaries using the free [MyMemory API](https://mymemory.translated.net/) via `deep-translator`.
-* **Email Delivery:** Defaults to Gmail SMTP (`465`/SSL), while supporting any SMTP provider (`587`/STARTTLS) and multiple recipients.
-* Swap out the country, timezone, month names, and target language via a config module (`tr_util.py`).
+<p align="center">
+  <img src="screenshots/architecture_drawing.jpeg" alt="news-digest-mailer Architecture" width="100%" />
+</p>
 
 ---
 
