@@ -23,7 +23,7 @@ A lightweight, free, automated foreign press briefing tool that collects recent 
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 <p align="center">
   <img src="screenshots/architecture_drawing.jpeg" alt="news-digest-mailer Architecture" width="100%" />
@@ -31,7 +31,7 @@ A lightweight, free, automated foreign press briefing tool that collects recent 
 
 ---
 
-## 📰 Integrated Newspapers
+## Integrated Newspapers
 
 | Newspaper | Fetch Method |
 | :--- | :--- |
@@ -152,7 +152,7 @@ GitHub Actions' native `on: schedule` cron triggers can experience significant d
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **AGPL-3.0 license** — see the [LICENSE](LICENSE) file for details.
 
